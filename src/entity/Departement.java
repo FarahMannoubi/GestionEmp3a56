@@ -12,6 +12,11 @@ public class Departement {
         this.nomDepartement = nomDepartement;
         this.nbrEmployes = nbrEmployes;
     }
+    public Departement(int id, String nomDepartement) {
+        this.id = id;
+        this.nomDepartement = nomDepartement;
+        this.nbrEmployes = nbrEmployes;
+    }
 
     public int getId() {
         return id;

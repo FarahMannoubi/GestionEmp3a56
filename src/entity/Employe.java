@@ -1,5 +1,7 @@
 package entity;
 
+import java.util.Objects;
+
 public class Employe implements Comparable<Employe> {
     private int id;
     private String nom;
@@ -13,6 +15,11 @@ public class Employe implements Comparable<Employe> {
         this.prenom = prenom;
          this.nomDepartement = nomDepartement;
          this.grade = grade;
+    }
+    public Employe(int id,String nom) {
+        this.id = id;
+        this.nom = nom;
+
     }
     public int getId() {
         return id;
@@ -64,6 +71,11 @@ public class Employe implements Comparable<Employe> {
             return employe.id == this.id&&employe.nom.equals(this.nom);
         }
         return false;
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(id, nom);
     }
 
     @Override
